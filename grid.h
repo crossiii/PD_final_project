@@ -10,4 +10,6 @@ typedef struct
     int width, length;
 } Grid;
 
+void grid_init(Grid *grid, int width, int length);
+
 #endif
