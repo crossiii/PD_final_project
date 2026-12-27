@@ -1,1 +1,1 @@
-void grid();
+void grid(int width, int length);
